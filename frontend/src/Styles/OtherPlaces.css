@@ -1,0 +1,89 @@
+/* OtherPlaces.css */
+
+.other-places-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  .place-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .place-section.reverse {
+    flex-direction: row-reverse;
+  }
+  
+  .place-image {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .place-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+  
+  .place-text {
+    flex: 1;
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+  
+  .place-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 80px;
+    color: #2e5a7b;
+    font-weight: bold;
+    position: relative;
+  }
+  
+  .place-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #2e5a7b;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+  
+
+
+  /* Autres styles conservés tels quels... */
+
+h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 700;
+    color: #1e3a5f; /* Bleu froid et élégant */
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+  }
+
+
+  @media (max-width: 1000px) {
+    .place-section {
+      flex-direction: column !important; /* For normal and .reverse */
+      text-align: center;
+    }
+  
+    .place-image,
+    .place-text {
+      width: 100%;
+    }
+  
+    .place-text {
+      margin-top: 20px;
+    }
+  }
+  

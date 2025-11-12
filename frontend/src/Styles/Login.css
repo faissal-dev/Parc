@@ -1,0 +1,131 @@
+/* Wrapper global */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Conteneur principal */
+.login-container {
+  display: flex;
+  width: 850px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.login-container:hover {
+  transform: scale(1.01);
+}
+
+/* Image */
+.image-container {
+  flex: 1;
+  background-color: #007b5e;
+}
+
+.login-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.99);
+  transition: filter 0.3s ease;
+}
+
+.login-image:hover {
+  filter: brightness(0.85);
+}
+
+/* Formulaire */
+.form-container {
+  flex: 1;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fdfdfd;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #007b5e;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+/* Champs */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #007b5e;
+  box-shadow: 0 0 5px rgba(0, 123, 94, 0.3);
+}
+
+/* Bouton submit */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #007b5e;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #005e47;
+  transform: translateY(-2px);
+}
+
+button[type="submit"]:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Lien */
+.link-register {
+  color: #007b5e;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.link-register:hover {
+  color: #004f3b;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .image-container,
+  .form-container {
+    width: 100%;
+    height: auto;
+  }
+
+  .login-image {
+    height: 250px;
+  }
+
+  .form-container {
+    padding: 2rem;
+  }
+}
